@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "nama": "Design Graphics Workshop",
+    "kategori": "Kreatif",
+    "tanggal": "12 Des 2026",
+    "lokasi": "Lab Komputer",
+    "kuota": 20,
+    "deskripsi": "Ubah ide sederhana menjadi solusi kreatif lewat proses design thinking.",
+    "ikon": "✳",
+    "warna": "art-creative"
+  },
+  {
+    "id": 2,
+    "nama": "Seminar Artificial Intelligence",
+    "kategori": "Akademik",
+    "tanggal": "14 Des 2026",
+    "lokasi": "Auditorium Utama",
+    "kuota": 100,
+    "deskripsi": "Diskusi tren teknologi, kecerdasan buatan, dan peluang karier digital.",
+    "ikon": "⌘",
+    "warna": "art-academic"
+  },
+  {
+    "id": 3,
+    "nama": "Kampus Go Green: Aksi Lingkungan",
+    "kategori": "Sosial",
+    "tanggal": "16 Des 2026",
+    "lokasi": "Taman Kampus",
+    "kuota": 50,
+    "deskripsi": "Aksi nyata menjaga lingkungan melalui penanaman dan edukasi hijau.",
+    "ikon": "❋",
+    "warna": "art-social"
+  },
+  {
+    "id": 4,
+    "nama": "Mini Soccer Fun Match",
+    "kategori": "Olahraga",
+    "tanggal": "17 Des 2026",
+    "lokasi": "Lapangan Mini Soccer",
+    "kuota": 20,
+    "deskripsi": "Bangun kekompakan dan sportivitas dalam pertandingan persahabatan.",
+    "ikon": "⚽",
+    "warna": "art-sport"
+  },
+  {
+    "id": 5,
+    "nama": "Public Speaking Workshop",
+    "kategori": "Akademik",
+    "tanggal": "18 Des 2026",
+    "lokasi": "Ruang Seminar Gedung A",
+    "kuota": 15,
+    "deskripsi": "Latih kepercayaan diri dan kemampuan menyampaikan gagasan di depan umum.",
+    "ikon": "◉",
+    "warna": "art-academic"
+  },
+  {
+    "id": 6,
+    "nama": "Pentas Seni Mahasiswa",
+    "kategori": "Kreatif",
+    "tanggal": "20 Des 2026",
+    "lokasi": "Amphitheater",
+    "kuota": 25,
+    "deskripsi": "Rayakan kreativitas mahasiswa melalui musik, tari, dan pertunjukan seni.",
+    "ikon": "♫",
+    "warna": "art-creative"
+  }
+]
